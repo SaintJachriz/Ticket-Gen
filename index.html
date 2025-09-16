@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+<body>
+  <div id="big-con">
+    <header>
+      <img src="./assets/images/logo-full.svg" alt="logo" class="logo-img">
+      <div class="header-text">
+        <h2>Your Journey to Coding Conf 2025 Starts Here!</h2>
+        <p>Secure your spot at next year's biggest coding conference.</p>
+      </div>
+    </header>
+    <main>
+      <form>
+        <div>
+          <label for="inputFile" class="button-lbl">Drag and drop or click to upload</label>
+          <button class="input-btn"><img src="./assets/images/icon-upload.svg" alt=""></button>
+          <input type="file" id="inputFile" accept="image/jpeg, image/png, image/jeg">
+          <div class="error-msg">upload your photo</div>
+        </div>
+        <div class="form-div">
+          <label for="user">Full Name</label><br>
+          <input type="text" id="user">
+          <div class="error-msg"></div>
+        </div>
+        <div class="form-div">
+          <label for="email">Email Address</label><br>
+          <input type="text" id="email" placeholder="example@gmail.com">
+          <div class="error-msg"></div>
+        </div>
+        <div class="form-div">
+          <label for="github">GitHub Username</label><br>
+          <input type="text" id="github" placeholder="@yourusername">
+          <div class="error-msg"></div>
+        </div>
+        <button id="btn">Generate My Ticket</button>
+      </form>
+    </main>
+  </div>
+  <footer>
+    <div class="container">
+      <div class="ticket-text">
+        <h3>Congrats, <i id="user-color">!</i> Your ticket is ready.</h3>
+        <p>We've emailed your ticket to <i id="email-color"></i> and will send updates in the run to the event.</p>
+      </div>
+
+      <div class="ticket-container">
+        <div class="ticket">
+          <div class="ticket-header">
+            <img src="./assets/images/logo-full.svg" alt="logo">
+            <p>Jan 31, 2025 / Austin, TX</p>
+          </div>
+
+            <div class="ticket-info">
+              <div class="move">
+                <img src="./images/profile.png" id="profilePic">
+                <div class="ticket-info-text">
+                  <h2 id="name"></h2>
+                  <p id="username"></p>
+                </div>
+              </div>
+              <p id="ticket-id"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+<script src="script.js"></script>
+</html>
